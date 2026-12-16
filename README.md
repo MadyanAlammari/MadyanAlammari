@@ -1,5 +1,5 @@
 # Hi, I'm Madyan Alammari 👋
-**Data Analyst | AI & Machine Learning | Python • SQL • Power BI**
+**Data Analyst | Business Intelligence | Python • SQL • Power BI | Data Quality & Automation**
 
 🎓 B.Sc. Computer Science @ King Abdulaziz University — GPA 4.9/5 | First-Class Honors with Distinction | 5 Years of Academic Excellence
 
@@ -9,9 +9,9 @@
 
 ## 🚀 About Me
 
-Computer Science professional with hands-on experience in data analytics, machine learning, and AI systems development. I focus on building systems that operate in complex, high-stakes environments — turning raw, messy data into intelligent, actionable outcomes.
+Computer Science graduate focused on data analysis, business intelligence and practical automation. Analyzed **5,573+ transactions across five retail branches**, delivered **five Power BI dashboard projects**, and built Python/OCR workflows that turn financial documents into reviewable results. Currently contributing to a confidential web MVP as a **Junior AI System Engineer (Contract) at Open Valor**.
 
-- 🧾 Built **AuditAI** — an enterprise-grade AI auditing system tested on 500+ real invoices (96.6% match rate)
+- 🧾 Built **AuditAI** — a three-person academic auditing project; implemented the Python backend and testing, with 423/438 invoice matches (96.6%) in its documented evaluation
 - 🎓 Advanced AI training at **KAUST Academy** — CNNs & Computer Vision (40 hrs)
 - 📐 Completed **Mathematics for ML & DS** Specialization — DeepLearning.AI (Linear Algebra · Calculus · Probability & Stats)
 - 🐍 Completed **Python AI Prerequisites** — KAUST Academy (5 courses · Jun 2026)
@@ -60,7 +60,9 @@ Computer Science professional with hands-on experience in data analytics, machin
 ## 📂 Featured Projects
 
 ### 🧾 AuditAI — AI-Powered External Auditor
-Senior Capstone Project @ KAU. Intelligent financial auditing system automating VAT validation, AR/AP reconciliation, duplicate detection, and hybrid OCR invoice matching. Tested on 500+ real invoices — **96.6% match rate, 80/100 audit score, 0 VAT errors**. Full web application with authentication, client management, and live dashboard.
+Three-person KAU capstone project. I implemented the Python backend, OCR/pdfplumber extraction, reconciliation logic and tests, working with accountants to understand the requirements. The documented evaluation reported **423 matches across 438 invoices (96.6%)**; this is a dataset-specific match rate, not a universal OCR accuracy claim. The public interface uses fictional records and simulated login.
+
+🖥️ [Try the original interface](https://madyanalammari.github.io/demos/auditai/)
 
 `Python` `OCR/Tesseract` `OpenCV` `pdfplumber` `Pandas` `Supabase` `Risk Scoring` `Anomaly Detection`
 
@@ -79,7 +81,7 @@ End-to-end ETL pipeline simulating a real-world retail data engineering workflow
 ---
 
 ### 🎓 Student Outcome Prediction — ML Classification
-Processed 7 datasets (32K+ records, 10M+ VLE logs). Engineered behavioral features, applied SMOTE for class balancing. Trained **Random Forest (85%)** and **Logistic Regression (82%)** with GridSearchCV. Deployed as real-time Streamlit app.
+Built a Python classification and Streamlit workflow using OULAD: **7 source tables, 32K+ enrollment records and 10M+ activity logs**. Features retain course/presentation keys. The corrected day-60 evaluation reached **72.4% accuracy / 71.6% balanced accuracy on 3,873 held-out enrollments**, with disjoint students and SMOTE restricted to training folds. [Evaluation details](https://github.com/MadyanAlammari/student-outcome-prediction/blob/main/docs/evaluation.json).
 
 `Python` `Scikit-learn` `Random Forest` `SMOTE` `GridSearchCV` `Streamlit` `Power BI`
 
@@ -88,7 +90,7 @@ Processed 7 datasets (32K+ records, 10M+ VLE logs). Engineered behavioral featur
 ---
 
 ### ✈️ Flight Delays Analysis & Intelligence Dashboard
-Analyzed 5.8M+ flight records to surface delay patterns, seasonal trends, and airline performance KPIs. Built interactive Power BI dashboards enabling data-driven scheduling decisions.
+Independently analyzed **5.82M flight records, 14 airlines and 322 airports**, combining Python, a four-page Power BI dashboard and a Streamlit interface to explore delay patterns and operational KPIs.
 
 `Python` `Pandas` `Power BI` `Feature Engineering` `EDA`
 
@@ -97,9 +99,9 @@ Analyzed 5.8M+ flight records to surface delay patterns, seasonal trends, and ai
 ---
 
 ### 📚 University Library Database Design
-Full relational database design for a university library system. Covers ER diagram, schema mapping, normalization to 3NF, SQL table creation scripts (10+ tables, 15+ relationships), and 5 advanced queries with real sample data.
+Full relational database design for a university library system. Covers ER diagram, schema mapping, normalization to 3NF, a schema covering **10 entities and five query examples**. The original 40-page team report is restored, alongside a maintained SQLite companion using fictional sample data.
 
-`SQL Server` `Oracle SQL` `ERD` `Normalization` `3NF` `Database Design`
+`SQL` `Oracle SQL` `SQLite` `ERD` `Normalization` `3NF` `Database Design`
 
 🔗 [View on GitHub](https://github.com/MadyanAlammari/Library-Database-Design)
 
@@ -145,9 +147,11 @@ Full relational database design for a university library system. Covers ER diagr
 
 | Role | Company | Period | Highlights |
 |---|---|---|---|
+| Junior AI System Engineer (Contract) | [Open Valor](https://openvalor.com.sa/) | Sep 2026 – Present | Contributing to a confidential web MVP under a project-based contract |
+| Deputy Director (Contract, Remote) | [TEEM MENTIS](https://teemmentis.club/) | Dec 2026 – Present | Early-stage technology projects and solutions |
 | Business & Financial Data Assistant | Al Saadah Gold & Silver | Jan – Apr 2026 | Analyzed sales/purchase data across **5 branches**, covering **5,573+ transactions** |
-| Data Analytics & Data Science Intern | Deanship of IT · KAU | Jun – Aug 2025 | Delivered **6 Power BI dashboard projects** for university stakeholders |
-| Digital Transformation Intern | Petromin Corporation | May – Jun 2025 | Trained **900+ employees** on **50+ AI productivity tools** |
+| Data Analytics & Data Science Intern | Deanship of IT · KAU | Jun – Aug 2025 | Delivered **5 Power BI dashboard projects** for university stakeholders |
+| Digital Transformation Intern | Petromin Corporation | Jun – Aug 2025 | Trained **900+ employees** on **50+ AI productivity tools** |
 | Academic Explainer (Freelance) | Bravo Me Platform | Jan 2024 – Present | Simplified technical concepts for **110+ subscribers** |
 
 ---
@@ -155,7 +159,7 @@ Full relational database design for a university library system. Covers ER diagr
 ## 📫 Connect with Me
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-8b5cf6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://madyanalammari.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/madyan-alammari-73852a170)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/madyan-alammari/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Madyan3172001@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MadyanAlammari)
 
