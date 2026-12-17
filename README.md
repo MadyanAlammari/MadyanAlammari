@@ -147,7 +147,7 @@ Full relational database design for a university library system. Covers ER diagr
 
 | Role | Company | Period | Highlights |
 |---|---|---|---|
-| Junior AI System Engineer (Contract) | [Open Valor](https://openvalor.com.sa/) | Sep 2026 – Present | Contributing to a confidential web MVP under a project-based contract |
+| Junior AI System Engineer (Contract) | [Open Valor](https://openvalor.com.sa/) | Oct 2026 – Present | Contributing to a confidential web MVP under a project-based contract |
 | Deputy Director (Contract, Remote) | [TEEM MENTIS](https://teemmentis.club/) | Dec 2026 – Present | Early-stage technology projects and solutions |
 | Business & Financial Data Assistant | Al Saadah Gold & Silver | Jan – Apr 2026 | Analyzed sales/purchase data across **5 branches**, covering **5,573+ transactions** |
 | Data Analytics & Data Science Intern | Deanship of IT · KAU | Jun – Aug 2025 | Delivered **5 Power BI dashboard projects** for university stakeholders |
