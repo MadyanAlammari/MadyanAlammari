@@ -81,7 +81,7 @@ End-to-end ETL pipeline simulating a real-world retail data engineering workflow
 ---
 
 ### 🎓 Student Outcome Prediction — ML Classification
-Built a Python classification and Streamlit workflow using OULAD: **7 source tables, 32K+ enrollment records and 10M+ activity logs**. Features retain course/presentation keys. The corrected day-60 evaluation reached **72.4% accuracy / 71.6% balanced accuracy on 3,873 held-out enrollments**, with disjoint students and SMOTE restricted to training folds. [Evaluation details](https://github.com/MadyanAlammari/student-outcome-prediction/blob/main/docs/evaluation.json).
+Built a Python classification workflow with **5-fold student-grouped validation** and a public Streamlit app. **87.8% accuracy / 85.2% balanced accuracy on 3,873 held-out enrollments at course day 180**; CV accuracy **87.6%**. Later-course prediction, with no students shared across training and test sets. [Try the prediction app](https://madyanalammari.github.io/demos/student-prediction/) · [Evaluation details](https://github.com/MadyanAlammari/student-outcome-prediction/blob/main/docs/evaluation.json).
 
 `Python` `Scikit-learn` `Random Forest` `SMOTE` `GridSearchCV` `Streamlit` `Power BI`
 
